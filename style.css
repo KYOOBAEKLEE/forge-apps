@@ -1,0 +1,5 @@
+body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#172b4d;background:#fff}
+a{color:#0c66e4}nav{margin-bottom:2rem;font-size:.95rem}nav a{margin-right:1rem}
+h1{font-size:1.8rem}h2{margin-top:2rem;font-size:1.25rem}table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #dcdfe4;padding:.4rem .6rem;text-align:left;vertical-align:top}
+code{background:#f1f2f4;padding:.1rem .3rem;border-radius:3px}footer{margin-top:3rem;font-size:.85rem;color:#626f86}

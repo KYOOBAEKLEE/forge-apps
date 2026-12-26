@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filesweep for Jira — documentation</title>
+<meta name="description" content="How to use Filesweep: find large and old Jira attachments, export them, and delete them safely with preview, receipt and approvals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="./">Support</a><a href="querywatch.html">Querywatch</a><a href="filesweep.html">Filesweep</a><a href="pagebroom.html">Pagebroom</a><a href="privacy.html">Privacy</a></nav>
+<main>
+<h1>Filesweep for Jira</h1>
+<p>Find the attachments that fill your Jira storage and remove them without accidents.</p>
+<h2>Where to find it</h2>
+<p>Jira admins: <em>Apps → Manage apps → Filesweep</em> (all projects). Project admins: the <em>Filesweep</em> page in the project (that project only).</p>
+<h2>Find attachments</h2>
+<ol>
+<li>Enter a JQL query (the default lists issues with attachments, oldest first) and, if you like, a minimum size in MB. On a project's Filesweep page the search always covers that project, so there is no JQL field.</li>
+<li>Select <strong>Find</strong>. The list is sorted by size, with totals by project and file type.</li>
+<li><strong>Export CSV</strong> downloads the list: file name, size, issue, project, status, resolved date, author, created date, link.</li>
+</ol>
+<p>A search lists up to 5,000 attachments. If it is cut off you get a notice; narrow the JQL.</p>
+<h2>Delete</h2>
+<ol>
+<li>Tick the files (up to 500 per run) and select <strong>Preview deletion</strong>. Nothing is deleted yet.</li>
+<li>Select <strong>Download receipt (CSV)</strong>. Open the links in the preview first if you want to keep a copy of a file.</li>
+<li>Type the phrase shown, for example <code>DELETE 12</code>, and confirm.</li>
+</ol>
+<p>Deletion uses your own Jira permissions. Afterwards each issue gets a comment listing the removed files, their size and the date. <strong>Deleted attachments cannot be restored</strong> by Filesweep or by Jira, so keep the copies you need.</p>
+<h2>Retention rules and approvals</h2>
+<ol>
+<li>Under <em>Retention rules</em>, save a rule: a name, the project, a minimum size and how many months ago the issue was resolved.</li>
+<li>Select <strong>Find matches</strong>, tick files and select <strong>Request approval</strong>.</li>
+<li>Another project admin opens <em>Approvals</em>, selects <strong>View files</strong>, then approves or rejects. You cannot approve your own request.</li>
+<li>After approval, select <strong>Review and delete</strong> and follow the three delete steps above.</li>
+</ol>
+<p>The approval covers exactly the files the approver was shown. Files are checked against Jira again each time; files that are gone or no longer match the rule are left out. An approval expires after 7 days. A project with only one admin cannot use rule-based deletion; delete from a normal search instead.</p>
+<h2>Storage budgets</h2>
+<p>Jira admins can set a storage budget in GB per project. Usage is checked once a week. Projects over budget are flagged at the top of Filesweep and on the project's Filesweep page.</p>
+<h2>Permissions the app asks for</h2>
+<table>
+<tr><th>Permission</th><th>Used for</th></tr>
+<tr><td><code>read:jira-work</code></td><td>Searching issues and listing their attachments, checking whether you are an admin, the weekly storage total.</td></tr>
+<tr><td><code>write:jira-work</code></td><td>Deleting the attachments you confirmed and adding the comment to the issue.</td></tr>
+<tr><td><code>storage:app</code></td><td>Rules, budgets, weekly totals and approval requests.</td></tr>
+</table>
+<p>Filesweep never copies or stores attachment contents.</p>
+<p>Questions? See <a href="./">Support</a>.</p>
+</main>
+<footer>Querywatch, Filesweep and Pagebroom are independent apps for Atlassian Cloud. Not affiliated with or endorsed by Atlassian. Last updated 26 December 2026.</footer>
+</body>
+</html>

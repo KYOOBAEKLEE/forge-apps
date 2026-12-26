@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Querywatch for Confluence — documentation</title>
+<meta name="description" content="How to use Querywatch: CQL search with saved searches, change tracking, counts, CSV export and a results macro for Confluence Cloud.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="./">Support</a><a href="querywatch.html">Querywatch</a><a href="filesweep.html">Filesweep</a><a href="pagebroom.html">Pagebroom</a><a href="privacy.html">Privacy</a></nav>
+<main>
+<h1>Querywatch for Confluence</h1>
+<p>A CQL search screen that remembers what you saw last time.</p>
+<h2>Search</h2>
+<ol>
+<li>Open <em>Apps → Querywatch</em>.</li>
+<li>Type a CQL query, for example <code>space = DOCS and label = "review" order by lastmodified desc</code>, and select <strong>Search</strong>.</li>
+<li>Use <strong>Columns</strong> to choose what to show: title, type, space, owner, modifier, modified, version, labels, url.</li>
+</ol>
+<p>A search shows up to 1,000 results. If a search is cut off you get a notice; narrow the CQL to see everything.</p>
+<h2>Saved searches and change tracking</h2>
+<ol>
+<li>Enter a name and select <strong>Save search</strong>. Tick <em>Share with everyone on this site</em> to put it on the shared list.</li>
+<li>Later, select the saved search by name. Querywatch runs it again and shows <em>Since you last opened this search</em>: how many pages are new, changed, or no longer matching. New and changed pages get a marker in the table.</li>
+</ol>
+<p>The comparison is per person: each user sees changes since their own last visit. It is skipped when a result is cut off at the 1,000 limit. You can keep up to 100 saved searches, and share up to 20.</p>
+<h2>Count and export</h2>
+<p>Select <strong>Group and count by</strong> (space, owner, label or month) to see totals above the results. <strong>Export CSV</strong> downloads the visible columns, with the totals on top when grouping is on. If your browser blocks the download, the CSV text is shown below the table for copying.</p>
+<h2>Results macro</h2>
+<ol>
+<li>Edit a page, type <code>/Querywatch results</code> and insert the macro.</li>
+<li>In the macro settings enter the CQL and, if you like, the maximum number of rows (default 25, up to 200).</li>
+</ol>
+<p><code>currentSpace()</code> and <code>currentContent()</code> are supported, for example <code>space = currentSpace() and label = "howto"</code>. Each viewer sees only pages they have permission to see.</p>
+<h2>Permissions the app asks for</h2>
+<table>
+<tr><th>Permission</th><th>Used for</th></tr>
+<tr><td><code>search:confluence</code></td><td>Running your CQL search.</td></tr>
+<tr><td><code>read:confluence-content.summary</code></td><td>Title, type, version, labels and dates of results.</td></tr>
+<tr><td><code>read:confluence-space.summary</code></td><td>The space of each result.</td></tr>
+<tr><td><code>read:confluence-user</code></td><td>Names of owner and last modifier.</td></tr>
+<tr><td><code>storage:app</code></td><td>Saved searches and the page-id/version list used for change tracking.</td></tr>
+</table>
+<p>Querywatch is read-only. It cannot change or delete content and it does not read page bodies.</p>
+<p>Questions? See <a href="./">Support</a>.</p>
+</main>
+<footer>Querywatch, Filesweep and Pagebroom are independent apps for Atlassian Cloud. Not affiliated with or endorsed by Atlassian. Last updated 26 December 2026.</footer>
+</body>
+</html>

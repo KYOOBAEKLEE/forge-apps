@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagebroom for Confluence — documentation</title>
+<meta name="description" content="How to use Pagebroom: bulk label, owner and watcher changes for Confluence Cloud with preview, CSV round trip, leaver handover and undo.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="./">Support</a><a href="querywatch.html">Querywatch</a><a href="filesweep.html">Filesweep</a><a href="pagebroom.html">Pagebroom</a><a href="privacy.html">Privacy</a></nav>
+<main>
+<h1>Pagebroom for Confluence</h1>
+<p>Change many pages at once, see every change first, and undo it later.</p>
+<h2>Where to find it</h2>
+<p><em>Apps → Pagebroom</em> for the whole site, or <em>Space settings → Pagebroom</em> to work inside one space.</p>
+<h2>Find pages</h2>
+<p>Enter a CQL query and select <strong>Find</strong>. Tick the pages or blog posts you want to change.</p>
+<h2>Bulk changes</h2>
+<ol>
+<li>Under <em>Change the selected pages</em> choose an action: add label, remove label, replace label, change owner, add watcher, remove watcher, or archive.</li>
+<li>Select <strong>Preview</strong>. The preview lists each change. Nothing has been changed yet.</li>
+<li>Type the phrase shown, for example <code>APPLY 40</code> (or <code>ARCHIVE 40</code> when archiving), and confirm.</li>
+</ol>
+<p>A run holds up to 500 changes and uses your own Confluence permissions. <strong>Archiving cannot be undone from Pagebroom</strong>; restore archived pages from the Confluence archive.</p>
+<h2>Edit in a spreadsheet</h2>
+<ol>
+<li>Select <strong>Export CSV</strong> and open the file in your spreadsheet.</li>
+<li>Change cells in the <code>title</code>, <code>ownerId</code> or <code>labels</code> columns (labels separated by spaces). Leave the <code>id</code> column as it is.</li>
+<li>Copy the whole sheet as CSV, paste it into <em>Paste edited CSV</em> and select <strong>Preview changes from pasted CSV</strong>.</li>
+</ol>
+<p>Only cells you changed are applied, after the same preview and confirmation.</p>
+<h2>Hand over a leaver's pages</h2>
+<p>Enter the Atlassian account id of the person who left (shown in the address of their profile page), pick the new owner, then select <strong>Preview handover</strong>. Pagebroom finds pages the person created or edited. Pages they own go to the new owner, pages only they could edit are opened to the new owner, and their watches are removed.</p>
+<h2>Undo</h2>
+<p><em>Recent runs</em> lists your last 20 runs for 90 days. Select <strong>Undo</strong> to preview and apply the reverse. Pages that someone changed again since the run are left alone. Runs are private to the person who made them.</p>
+<h2>Permissions the app asks for</h2>
+<table>
+<tr><th>Permission</th><th>Used for</th></tr>
+<tr><td><code>search:confluence</code></td><td>Finding the pages.</td></tr>
+<tr><td><code>read:confluence-content.summary</code></td><td>Title, labels, owner and version.</td></tr>
+<tr><td><code>read:confluence-content.all</code></td><td>Seeing who may edit a restricted page, for handover. Page bodies are not requested.</td></tr>
+<tr><td><code>write:confluence-content</code></td><td>Labels, watchers, edit restrictions and archiving.</td></tr>
+<tr><td><code>read:confluence-user</code></td><td>Checking whether a person watches a page.</td></tr>
+<tr><td><code>read:page:confluence</code>, <code>write:page:confluence</code></td><td>Reading and changing owner and title.</td></tr>
+<tr><td><code>storage:app</code></td><td>Your undo records.</td></tr>
+</table>
+<p>Questions? See <a href="./">Support</a>.</p>
+</main>
+<footer>Querywatch, Filesweep and Pagebroom are independent apps for Atlassian Cloud. Not affiliated with or endorsed by Atlassian. Last updated 26 December 2026.</footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Querywatch, Filesweep, Pagebroom</title>
+<meta name="description" content="Privacy policy for the Querywatch, Filesweep and Pagebroom apps for Atlassian Cloud.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="./">Support</a><a href="querywatch.html">Querywatch</a><a href="filesweep.html">Filesweep</a><a href="pagebroom.html">Pagebroom</a><a href="privacy.html">Privacy</a></nav>
+<main>
+<h1>Privacy policy</h1>
+<p>Effective 26 December 2026. This policy covers the Atlassian Cloud apps <strong>Querywatch for Confluence</strong>, <strong>Filesweep for Jira</strong> and <strong>Pagebroom for Confluence</strong> ("the apps") and this website. "We" means the publisher of the apps.</p>
+
+<h2>Summary</h2>
+<ul>
+<li>The apps run entirely on Atlassian Forge, inside Atlassian's cloud.</li>
+<li>The apps do not send your data to us or to any third party. They have no external servers and make no outside network requests.</li>
+<li>We cannot see your pages, issues, attachments or users.</li>
+<li>The apps store only the small records listed below, in Forge storage hosted by Atlassian.</li>
+</ul>
+
+<h2>What the apps read</h2>
+<p>To do their job the apps read data from your Confluence or Jira site through Atlassian's APIs: search results, page titles, labels, owners and versions (Querywatch, Pagebroom), page edit restrictions and watchers (Pagebroom), and issue keys, statuses and attachment names, sizes and dates (Filesweep). Searches and changes run in your browser with your own permissions. This data is shown to you and is not stored by the apps, except as listed next. The apps do not read page bodies or attachment contents.</p>
+
+<h2>What the apps store</h2>
+<table>
+<tr><th>App</th><th>Stored in Forge storage</th></tr>
+<tr><td>Querywatch</td><td>Saved searches: name, CQL text and the Atlassian account id of the person who saved it. For change tracking, per user and saved search: a list of page ids with version numbers.</td></tr>
+<tr><td>Filesweep</td><td>Retention rules (name, project key, size and age limits). Storage budgets (project key, limit). Weekly usage totals per budgeted project (bytes, file count, time). Approval requests: attachment ids, issue keys, file sizes, rule name, status, times, and the Atlassian account ids of requester and approver. A short history of finished requests.</td></tr>
+<tr><td>Pagebroom</td><td>Undo records, per user: page ids, the kind of change and the before/after value (label, owner or watcher account id, or page title), with the time of the run. Kept for 90 days, at most 20 runs per person.</td></tr>
+</table>
+<p>The only personal data in these records are Atlassian account ids, and any personal data you yourself type into a search name, CQL text, rule name or page title.</p>
+<p>Files you download from the apps (CSV exports, deletion receipts) are created in your browser and saved on your device. We do not receive them. Filesweep also writes a comment on each issue it deletes attachments from; that comment is part of your Jira data.</p>
+
+<h2>Where data is stored and for how long</h2>
+<p>App data is stored in Atlassian Forge hosted storage and is handled by Atlassian under its own terms and privacy policy. It stays until you delete it in the app (saved searches, rules, budgets), until it expires (undo records after 90 days), or until the app is uninstalled, when Atlassian deletes the app's storage for your site.</p>
+
+<h2>Sharing</h2>
+<p>We do not sell, share or transfer app data. We have no access to it. Atlassian, as the platform provider, hosts it.</p>
+
+<h2>Licence and sales information</h2>
+<p>When you install or buy an app through Atlassian Marketplace, Atlassian gives us licence and contact details for your organisation (such as company name, site address, and the technical and billing contact's name and email). We use them only to provide support, to manage licences and to send important notices about the app. We do not use them for unrelated marketing.</p>
+
+<h2>Support requests</h2>
+<p>If you contact us through the <a href="https://github.com/KYOOBAEKLEE/forge-apps/issues">issue tracker</a>, what you write is public and is processed by GitHub. Please do not include confidential or personal data.</p>
+
+<h2>This website</h2>
+<p>This site is hosted on GitHub Pages. We set no cookies and use no analytics here. GitHub may log technical data such as IP addresses, as described in GitHub's privacy statement.</p>
+
+<h2>Your rights</h2>
+<p>Because app data lives in your Atlassian site, your site administrators can view, export or delete it by using or uninstalling the app. For any request about data we hold (licence and support information), including access, correction or deletion, open a request in the <a href="https://github.com/KYOOBAEKLEE/forge-apps/issues/new">issue tracker</a> without personal details and we will arrange a private channel.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy we will update this page and its effective date. Changes that affect what the apps store are also noted in the app's release notes.</p>
+</main>
+<footer>Querywatch, Filesweep and Pagebroom are independent apps for Atlassian Cloud. Not affiliated with or endorsed by Atlassian. Last updated 26 December 2026.</footer>
+</body>
+</html>
